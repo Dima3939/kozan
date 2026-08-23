@@ -1,0 +1,19 @@
+# Kōzan Project Architecture & Coding Standards
+
+## 1. Project Philosophy
+- **Name**: Kōzan (光山) — Artisanal Japanese E-Commerce Platform
+- **Stack**: Vue 3 + Nuxt 3 (Nitro SSR/SSG) + Pinia + TailwindCSS + Stripe integration
+- **Aesthetic**: Warm Apple-Minimalism, Wabi-Sabi typography, and high-conversion UX.
+- **Language**: English strictly for all code, variable names, docstrings, and commits. Zero mentions of AI generation.
+
+## 2. Directory Structure
+- `server/api/`: Nuxt Nitro Server endpoints for products, currency rates, coupons, and orders.
+- `stores/`: Pinia state modules (`cartStore`, `currencyStore`, `catalogStore`, `checkoutStore`, `themeStore`).
+- `components/`: Modular component groups (`layout/`, `home/`, `catalog/`, `product/`, `checkout/`, `ui/`).
+- `pages/`: Nuxt file-system routing.
+
+## 3. Key Design Tokens
+- Background Base: `#FAFAF7` (Light) / `#121212` (Dark)
+- Primary Obsidian: `#1A1A1A`
+- Artisanal Clay Accent: `#8B6D47` / `#A6865E`
+- Subtle Borders: `#E8E5E0` / `#2E2E2E`
