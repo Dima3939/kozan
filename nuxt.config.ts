@@ -3,11 +3,7 @@ export default defineNuxtConfig({
   compatibilityDate: '2024-11-01',
   devtools: { enabled: false },
 
-  modules: [
-    '@nuxtjs/tailwindcss',
-    '@pinia/nuxt',
-    '@vueuse/nuxt'
-  ],
+  ssr: false,
 
   app: {
     baseURL: process.env.NUXT_APP_BASE_URL || '/',
@@ -44,6 +40,12 @@ export default defineNuxtConfig({
     }
   },
 
+  modules: [
+    '@nuxtjs/tailwindcss',
+    '@pinia/nuxt',
+    '@vueuse/nuxt'
+  ],
+
   css: ['~/assets/css/main.css'],
 
   tailwindcss: {
@@ -52,9 +54,6 @@ export default defineNuxtConfig({
   },
 
   nitro: {
-    prerender: {
-      crawlLinks: true,
-      routes: ['/']
-    }
+    preset: 'github-pages'
   }
 })
